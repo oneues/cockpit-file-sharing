@@ -1,0 +1,567 @@
+# Chinese translations for cockpit-file-sharing package.
+# Copyright (C) 2026 THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the cockpit-file-sharing package.
+# root <root@onecloud>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: cockpit-file-sharing\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-01-04 03:52+0800\n"
+"PO-Revision-Date: 2026-01-04 04:00+0800\n"
+"Last-Translator: root <root@onecloud>\n"
+"Language-Team: Chinese (simplified) <i18n-zh@googlegroups.com>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/common/ui/CephOptions.vue:121
+msgid "Remouted"
+msgstr "已重新挂载"
+
+#: src/common/ui/CephOptions.vue:128
+msgid "Removed remount for"
+msgstr "已移除重新挂载："
+
+#: src/common/ui/CephOptions.vue:134
+msgid "Set quota for"
+msgstr "已设置配额："
+
+#: src/common/ui/CephOptions.vue:140
+msgid "Removed quota for"
+msgstr "已移除配额："
+
+#: src/common/ui/CephOptions.vue:146
+msgid "Set layout pool for"
+msgstr "已设置布局池："
+
+#: src/common/ui/CephOptions.vue:152
+msgid "Removed layout pool for"
+msgstr "已移除布局池："
+
+#: src/common/ui/CephOptions.vue:218
+msgid "Remove Ceph Remount?"
+msgstr "是否移除 Ceph 重新挂载？"
+
+#: src/common/ui/CephOptions.vue:220
+msgid ""
+"Share was remounted by File Sharing for proper reporting of quotas.\n"
+"If this path is shared in another tab, you may want to keep it."
+msgstr ""
+"此共享已被“文件共享”重新挂载，以正确报告配额。\n"
+"如果此路径在其他标签页中也被共享，建议保留它。"
+
+#: src/common/ui/CephOptions.vue:224
+msgid "Remove"
+msgstr "移除"
+
+#: src/common/ui/CephOptions.vue:225
+msgid "Keep"
+msgstr "保留"
+
+#: src/common/ui/CephOptions.vue:297
+msgid "Enable Ceph Remount"
+msgstr "启用 Ceph 重新挂载"
+
+#: src/common/ui/CephOptions.vue:301
+msgid ""
+"When creating a Ceph share, a new filesystem mount point is created on top "
+"of the share directory. This is needed for Windows to properly report quotas "
+"through Samba."
+msgstr ""
+"创建 Ceph 共享时，会在共享目录之上创建一个新的文件系统挂载点。这是为了让 Windows 能通过 Samba 正确报告配额所必需的。"
+
+#: src/common/ui/CephOptions.vue:308
+msgid "Ceph Quota"
+msgstr "Ceph 配额"
+
+#: src/common/ui/CephOptions.vue:317
+msgid "Ceph Layout Pool"
+msgstr "Ceph 布局池"
+
+#: src/common/ui/UserSettingsView.vue:34
+msgid "Auto"
+msgstr "自动"
+
+#: src/common/ui/UserSettingsView.vue:38
+msgid "Always Show"
+msgstr "始终显示"
+
+#: src/common/ui/UserSettingsView.vue:42
+msgid "Always Hide"
+msgstr "始终隐藏"
+
+#: src/common/ui/UserSettingsView.vue:53
+msgid "File Sharing Settings"
+msgstr "文件共享设置"
+
+#: src/common/ui/UserSettingsView.vue:60
+msgid "Include System Accounts"
+msgstr "包含系统账户"
+
+#: src/common/ui/UserSettingsView.vue:62
+msgid ""
+"Include local users/groups with uids/gids between 0 and 1000 in dropdown "
+"lists."
+msgstr ""
+"在下拉列表中包含 UID/GID 在 0 到 1000 之间的本地用户/组。"
+
+#: src/common/ui/UserSettingsView.vue:66
+msgid "Include Domain (Active Directory) Accounts"
+msgstr "包含域（Active Directory）账户"
+
+#: src/common/ui/UserSettingsView.vue:69
+msgid ""
+"Include users/groups from Domain/Active Directory in dropdown lists.\n"
+"Warning: this can cause performance issues on large domains."
+msgstr ""
+"在下拉列表中包含来自域/Active Directory 的用户/组。\n"
+"警告：在大型域环境中可能导致性能问题。"
+
+#: src/common/ui/UserSettingsView.vue:76 src/common/ui/UserSettingsView.vue:96
+#: src/common/ui/UserSettingsView.vue:113
+msgid "Configuration Path"
+msgstr "配置路径"
+
+#: src/common/ui/UserSettingsView.vue:86
+msgid "Samba Tab Visibility"
+msgstr "Samba 标签页可见性"
+
+#: src/common/ui/UserSettingsView.vue:106
+msgid "NFS Tab Visibility"
+msgstr "NFS 标签页可见性"
+
+#: src/common/ui/UserSettingsView.vue:124
+msgid "iSCSI Subnet Mask"
+msgstr "iSCSI 子网掩码"
+
+#: src/common/ui/UserSettingsView.vue:129
+msgid "Clustered Server"
+msgstr "集群服务器"
+
+#: src/common/ui/UserSettingsView.vue:133
+msgid "iSCSI Tab Visibility"
+msgstr "iSCSI 标签页可见性"
+
+#: src/common/ui/UserSettingsView.vue:152
+#: src/tabs/samba/ui/GlobalConfigEditor.vue:122
+msgid "Cancel"
+msgstr "取消"
+
+#: src/common/ui/UserSettingsView.vue:164
+#: src/tabs/samba/ui/GlobalConfigEditor.vue:129
+msgid "Apply"
+msgstr "应用"
+
+#: src/tabs/iSCSI/ui/screens/logicalUnitNumbers/LogicalUnitNumberEditor.vue:5
+msgid "New LUN"
+msgstr "新建 LUN"
+
+#: src/tabs/iSCSI/ui/screens/logicalUnitNumbers/LogicalUnitNumberEditor.vue:10
+msgid "Unit Number"
+msgstr "单元编号"
+
+#: src/tabs/iSCSI/ui/screens/logicalUnitNumbers/LogicalUnitNumberEditor.vue:19
+msgid "Device"
+msgstr "设备"
+
+#: src/tabs/iSCSI/ui/screens/target/TargetEditor.vue:5
+msgid "New Target"
+msgstr "新建目标"
+
+#: src/tabs/iSCSI/ui/screens/target/TargetEditor.vue:10
+msgid "Target Name"
+msgstr "目标名称"
+
+#: src/tabs/iSCSI/ui/screens/target/TargetEditor.vue:19
+#: src/tabs/iSCSI/ui/screens/portal/PortalEditor.vue:10
+msgid "Portal Address"
+msgstr "门户地址"
+
+#: src/tabs/iSCSI/ui/screens/virtualDevice/FileIOCreationPrompt.vue:11
+msgid "File Size"
+msgstr "文件大小"
+
+#: src/tabs/iSCSI/ui/screens/virtualDevice/VirtualDeviceEditor.vue:10
+msgid "New iSCSI Device"
+msgstr "新建 iSCSI 设备"
+
+#: src/tabs/iSCSI/ui/screens/virtualDevice/VirtualDeviceEditor.vue:15
+#: src/tabs/iSCSI/ui/screens/radosBlockDeviceManagement/RBDDeviceCreationScreen.vue:10
+msgid "Device Name"
+msgstr "设备名称"
+
+#: src/tabs/iSCSI/ui/screens/virtualDevice/VirtualDeviceEditor.vue:27
+msgid "Device Type"
+msgstr "设备类型"
+
+#: src/tabs/iSCSI/ui/screens/virtualDevice/VirtualDeviceEditor.vue:39
+msgid "File Path"
+msgstr "文件路径"
+
+#: src/tabs/iSCSI/ui/screens/virtualDevice/VirtualDeviceEditor.vue:51
+msgid "Block Size"
+msgstr "块大小"
+
+#: src/tabs/iSCSI/ui/screens/virtualDevice/VirtualDeviceEditor.vue:209
+msgid "Create now"
+msgstr "立即创建"
+
+#: src/tabs/iSCSI/ui/screens/config/ConfigurationEditor.vue:4
+msgid "Import/Export Config"
+msgstr "导入/导出配置"
+
+#: src/tabs/iSCSI/ui/screens/config/ConfigurationEditor.vue:8
+msgid "Import"
+msgstr "导入"
+
+#: src/tabs/iSCSI/ui/screens/config/ConfigurationEditor.vue:11
+msgid "Export"
+msgstr "导出"
+
+#: src/tabs/iSCSI/ui/screens/config/ConfigurationEditor.vue:55
+msgid "Overwrite current configuration?"
+msgstr "是否覆盖当前配置？"
+
+#: src/tabs/iSCSI/ui/screens/config/ConfigurationEditor.vue:57
+msgid ""
+"The current iSCSI configuration will be force updated to the provided "
+"configuration file, discarding the existing configuration. \n"
+"\n"
+"You should export a copy of your config first."
+msgstr ""
+"当前 iSCSI 配置将被强制更新为所提供的配置文件，现有配置将被丢弃。\n"
+"\n"
+"建议先导出一份当前配置备份。"
+
+#: src/tabs/iSCSI/ui/screens/config/ConfigurationEditor.vue:65
+msgid "Imported configuration"
+msgstr "已导入配置"
+
+#: src/tabs/iSCSI/ui/screens/chapConfigurations/ChapConfigurationEditor.vue:5
+msgid "New CHAP Configuration"
+msgstr "新建 CHAP 配置"
+
+#: src/tabs/iSCSI/ui/screens/chapConfigurations/ChapConfigurationEditor.vue:10
+msgid "Username"
+msgstr "用户名"
+
+#: src/tabs/iSCSI/ui/screens/chapConfigurations/ChapConfigurationEditor.vue:19
+msgid "Password"
+msgstr "密码"
+
+#: src/tabs/iSCSI/ui/screens/chapConfigurations/ChapConfigurationEditor.vue:28
+msgid "CHAP Type"
+msgstr "CHAP 类型"
+
+#: src/tabs/iSCSI/ui/screens/radosBlockDeviceManagement/RBDDeviceCreationScreen.vue:5
+msgid "New Device"
+msgstr "新建设备"
+
+#: src/tabs/iSCSI/ui/screens/radosBlockDeviceManagement/RBDDeviceCreationScreen.vue:19
+msgid "Pool"
+msgstr "存储池"
+
+#: src/tabs/iSCSI/ui/screens/radosBlockDeviceManagement/RBDDeviceCreationScreen.vue:32
+msgid "Data Pool"
+msgstr "数据池"
+
+#: src/tabs/iSCSI/ui/screens/radosBlockDeviceManagement/RBDDeviceCreationScreen.vue:45
+msgid "Total Size"
+msgstr "总大小"
+
+#: src/tabs/iSCSI/ui/screens/radosBlockDeviceManagement/RBDDeviceCreationScreen.vue:54
+msgid "Number of RBDs to Split Across"
+msgstr "跨 RBD 数量"
+
+#: src/tabs/iSCSI/ui/screens/radosBlockDeviceManagement/RBDExpansionScreen.vue:5
+msgid ""
+") }}</div>\n"
+"      </div>\n"
+"    \n"
+"      <InputLabelWrapper>\n"
+"        <template #label>\n"
+"          {{ _(\"New Size\") }}\n"
+"        </template>\n"
+"\n"
+"        <ByteInput v-model=\"tempOptions.maximumSize\"/>\n"
+"        <ValidationResultView v-bind=\"sizeValidationResult\" />\n"
+"      </InputLabelWrapper>\n"
+"    </div>\n"
+"\n"
+"      <template v-slot:footer>\n"
+"        <div class=\"button-group-row justify-end grow\">\n"
+"          <button class=\"btn btn-secondary\" "
+"@click=\"emit('close')\">{{ \"Cancel\" }}</button>\n"
+"          <button\n"
+"            class=\"btn btn-primary\"\n"
+"            @click=\"actions.resizeDevice\"\n"
+"            :disabled=\"!validationScope.isValid() || !modified\"\n"
+"          >\n"
+"            {{ \"Create\" }}\n"
+"          </button>\n"
+"        </div>\n"
+"      </template>\n"
+"  </CardContainer>\n"
+"</template>\n"
+"\n"
+"<script setup lang=\"ts\">\n"
+"import { RadosBlockDevice } from \"@/tabs/iSCSI/types/cluster/"
+"RadosBlockDevice\";\n"
+"import { LogicalVolume } from \"@/tabs/iSCSI/types/cluster/LogicalVolume\";\n"
+"import { CardContainer, InputLabelWrapper, useTempObjectStaging, "
+"validationError, ValidationResultView, ValidationScope, validationSuccess, "
+"wrapActions, ByteInput } from \"@45drives/houston-common-ui\";\n"
+"import { ResultAsync, okAsync } from \"neverthrow\";\n"
+"import { inject, ref } from \"vue\";\n"
+"import type { ISCSIDriverClusteredServer } from \"@/tabs/iSCSI/types/drivers/"
+"ISCSIDriverClusteredServer\";\n"
+"import type { ProcessError } from \"@45drives/houston-common-lib\";\n"
+"\n"
+"const _cockpit = cockpit;\n"
+"\n"
+"const _ = cockpit.gettext;\n"
+"\n"
+"const driver = inject<ResultAsync<ISCSIDriverClusteredServer, "
+"ProcessError>>(\"iSCSIDriver\")!;\n"
+"\n"
+"const props = defineProps<{\n"
+"  device: RadosBlockDevice | LogicalVolume;\n"
+"}>();\n"
+"\n"
+"const emit = defineEmits<{\n"
+"  (e: \"close\"): void;\n"
+"}>();\n"
+"\n"
+"const resizeDevice = () => {\n"
+"  if (tempOptions.value.maximumSize !== undefined) {\n"
+"    return driver.map((driver) => driver.rbdManager)\n"
+"    .andThen((rbdManager) => {\n"
+"      if (props.device instanceof LogicalVolume) {\n"
+"        return rbdManager.expandLogicalVolume(props.device, tempOptions."
+"value.maximumSize!)\n"
+"        .map(() => emit('close'))\n"
+"        .map(() => undefined);\n"
+"      }\n"
+"      else {\n"
+"        return rbdManager.expandRadosBlockDevice(props.device, tempOptions."
+"value.maximumSize!)\n"
+"        .map(() => emit('close'))\n"
+"        .map(() => undefined);\n"
+"      }\n"
+"    })\n"
+"  }\n"
+"\n"
+"  return okAsync(undefined);\n"
+"};\n"
+"\n"
+"interface Options {\n"
+"  maximumSize: number | undefined;\n"
+"}\n"
+"\n"
+"const newOptions = ref<Options>({\n"
+"  maximumSize: props.device.maximumSize,\n"
+"});\n"
+"\n"
+"const { tempObject: tempOptions, modified, resetChanges } = "
+"useTempObjectStaging(newOptions);\n"
+"\n"
+"const actions = wrapActions({resizeDevice});\n"
+"\n"
+"const validationScope = new ValidationScope();\n"
+"\n"
+"const { validationResult: sizeValidationResult } = validationScope."
+"useValidator(() => {\n"
+"  if (tempOptions.value.maximumSize === undefined)\n"
+"    return validationError(\"A new larger size needs to be entered.\");\n"
+"\n"
+"  if (tempOptions.value.maximumSize <= props.device.maximumSize)\n"
+"    return validationError(\"The new size needs to be larger than the "
+"current size.\");\n"
+"\n"
+"  return validationSuccess();\n"
+"});\n"
+"\n"
+"</script>\n"
+"  "
+msgstr ""
+
+#: src/tabs/iSCSI/ui/screens/radosBlockDeviceManagement/RBDTable.vue:6
+msgid "RBD/LVs"
+msgstr "RBD/逻辑卷"
+
+#: src/tabs/iSCSI/ui/screens/initiators/InitiatorEditor.vue:5
+msgid "New Initiator"
+msgstr "新建发起端"
+
+#: src/tabs/iSCSI/ui/screens/initiators/InitiatorEditor.vue:10
+#: src/tabs/samba/ui/ShareListView.vue:55
+msgid "Name"
+msgstr "名称"
+
+#: src/tabs/iSCSI/ui/screens/initiatorGroups/InitiatorGroupEditor.vue:10
+msgid "New Initiator Group"
+msgstr "新建发起端组"
+
+#: src/tabs/iSCSI/ui/screens/initiatorGroups/InitiatorGroupEditor.vue:15
+msgid "Group Name"
+msgstr "组名称"
+
+#: src/tabs/iSCSI/ui/screens/portal/PortalEditor.vue:5
+msgid "New Portal"
+msgstr "新建门户"
+
+#: src/tabs/nfs/ui/NFSExportListView.vue:33
+#: src/tabs/samba/ui/ShareListView.vue:34
+msgid "Share Configuration"
+msgstr "共享配置"
+
+#: src/tabs/nfs/ui/NFSExportListView.vue:54
+#: src/tabs/samba/ui/ShareListView.vue:56
+msgid "Path"
+msgstr "路径"
+
+#: src/tabs/nfs/ui/NFSExportListView.vue:55
+msgid "Comment"
+msgstr "注释"
+
+#: src/tabs/nfs/ui/NFSExportListView.vue:57
+#: src/tabs/samba/ui/ShareListView.vue:59
+msgid "Edit/Delete"
+msgstr "编辑/删除"
+
+#: src/tabs/nfs/ui/NFSExportListView.vue:59
+#: src/tabs/samba/ui/ShareListView.vue:61
+msgid "Add new share"
+msgstr "添加新共享"
+
+#: src/tabs/nfs/ui/NFSExportEditor.vue:67
+msgid ""
+"Host - one of:\n"
+"  - single host (hostname, fully qualified domain name, IPv4, IPv6)\n"
+"  - NIS netgroup (@group)\n"
+"  - wildcard (glob style hostname e.g. *.local, pc[0123].local, jd?e."
+"desktop)\n"
+"  - IP network + mask (e.g. 10.0.0.0/22 or 192.168.0.0/255.255.252.0)\n"
+"\n"
+"Settings:\n"
+"  - Comma-separated list of export settings\n"
+"  - See <a href=\"https://linux.die.net/man/5/exports\">man exports(5)</a> "
+"for full list of settings\n"
+"  - Recommended client defaults: rw,sync,no_subtree_check"
+msgstr ""
+"主机 - 可选以下之一：\n"
+"  - 单个主机（主机名、完全限定域名、IPv4、IPv6）\n"
+"  - NIS 网络组（@group）\n"
+"  - 通配符（类 glob 主机名，例如 *.local、pc[0123].local、jd?e.desktop）\n"
+"  - IP 网络 + 掩码（例如 10.0.0.0/22 或 192.168.0.0/255.255.252.0）\n"
+"\n"
+"设置：\n"
+"  - 以逗号分隔的导出选项列表\n"
+"  - 完整选项列表请参阅 <a href=\"https://linux.die.net/man/5/exports\">man exports(5)</a>\n"
+"  - 推荐客户端默认值：rw,sync,no_subtree_check"
+
+#: src/tabs/nfs/ui/NFSExportEditor.vue:97
+msgid "Path already exported"
+msgstr "路径已导出"
+
+#: src/tabs/nfs/ui/NFSTabMain.vue:49
+msgid "Successfully added export for"
+msgstr "成功添加导出："
+
+#: src/tabs/nfs/ui/NFSTabMain.vue:55
+msgid "Successfully edited export for"
+msgstr "成功编辑导出："
+
+#: src/tabs/nfs/ui/NFSTabMain.vue:59
+msgid "Permanently delete export for"
+msgstr "永久删除导出："
+
+#: src/tabs/samba/ui/SambaTabMain.vue:66
+msgid "Updated global Samba configuration."
+msgstr "已更新全局 Samba 配置。"
+
+#: src/tabs/samba/ui/SambaTabMain.vue:88
+msgid "Successfully added share"
+msgstr "成功添加共享"
+
+#: src/tabs/samba/ui/SambaTabMain.vue:94
+msgid "Successfully updated share"
+msgstr "成功更新共享"
+
+#: src/tabs/samba/ui/SambaTabMain.vue:98
+msgid "Permanently delete"
+msgstr "永久删除"
+
+#: src/tabs/samba/ui/SambaTabMain.vue:121
+msgid "Successfully removed share"
+msgstr "成功移除共享"
+
+#: src/tabs/samba/ui/ShareListView.vue:57
+msgid "Description"
+msgstr "描述"
+
+#: src/tabs/samba/ui/GlobalConfigEditor.vue:65
+msgid "Global Configuration"
+msgstr "全局配置"
+
+#: src/tabs/samba/ui/GlobalConfigEditor.vue:72
+msgid "Server Description"
+msgstr "服务器描述"
+
+#: src/tabs/samba/ui/GlobalConfigEditor.vue:82
+msgid "Workgroup"
+msgstr "工作组"
+
+#: src/tabs/samba/ui/GlobalConfigEditor.vue:93
+msgid "Log Level"
+msgstr "日志级别"
+
+#: src/tabs/samba/ui/GlobalConfigEditor.vue:100
+msgid "Global MacOS Shares"
+msgstr "全局 macOS 共享"
+
+#: src/tabs/samba/ui/GlobalConfigEditor.vue:102
+msgid "Optimize all shares for MacOS"
+msgstr "为 macOS 优化所有共享"
+
+#: src/tabs/samba/ui/GlobalConfigEditor.vue:108
+msgid "Advanced"
+msgstr "高级"
+
+#: src/tabs/samba/ui/ShareEditor.vue:70
+msgid "Share name is required."
+msgstr "共享名称为必填项。"
+
+#: src/App.vue:62
+msgid "What's new"
+msgstr "新增功能"
+
+#: src/App.vue:64
+msgid ""
+"You can now turn on inclusion of Active Directory/Domain accounts in the "
+"settings menu.\n"
+"Warning: enabling can cause performance issues on large domains."
+msgstr ""
+"现在可在设置菜单中启用包含 Active Directory/域账户。\n"
+"警告：在大型域环境中启用可能导致性能问题。"
+
+#: src/App.vue:66
+msgid "Enable now"
+msgstr "立即启用"
+
+#: src/App.vue:93
+msgid "Not Domain Joined"
+msgstr "未加入域"
+
+#: src/App.vue:193
+msgid "No tabs to be displayed"
+msgstr "无可显示的标签页"
+
+#: src/App.vue:197
+msgid ""
+"Make sure at least one of samba, nfs, or scst are installed, or set the tab "
+"visibility to \"Always Show\" in the bottom-right settings menu."
+msgstr ""
+"请确保已安装 samba、nfs 或 scst 中至少一个，或在右下角设置菜单中将标签页可见性设为“始终显示”。"
